@@ -1548,7 +1548,8 @@
                 </div>
             </div>
 
-            <!-- Gift Registry -->
+            <!-- Gift Registry (tampil hanya jika CONFIG.showGiftRegistry = true) -->
+            <div id="gift-registry" style="display:none">
             <p class="gift-subtitle" data-aos="fade-up">Gift Registry - A little something to make our new chapter even more special.</p>
             <p class="gift-desc" data-aos="fade-up">Bagi Bapak/Ibu/Saudara/i yang berkenan memberikan hadiah dalam bentuk barang, kami telah menyediakan daftar pilihan agar setiap hadiah dapat menjadi sesuatu yang istimewa dan tidak berulang.</p>
 
@@ -1572,6 +1573,7 @@
 
             <div class="gift-grid" id="gift-grid" data-aos="fade-up">
                 <p style="grid-column:1/-1;text-align:center;color:var(--charcoal-light);font-size:0.85rem;">Memuat daftar hadiah...</p>
+            </div>
             </div>
         </div>
     </section>
@@ -1638,6 +1640,10 @@
     groomName: 'Ali',
     brideName: 'Alo',
     weddingDate: '2026-12-25T09:00:00',
+
+    // Gift Registry (daftar hadiah barang + alamat pengiriman).
+    // false = disembunyikan, hanya nomor rekening yang tampil. true = tampil lagi.
+    showGiftRegistry: false,
  
     // FIX #1: Satu base URL saja, action ditambahkan otomatis
     apiBase: 'https://script.google.com/macros/s/AKfycbw6HGoWadyq1PcnVp6Lz6cc4tdBxyfEnxCYlFgPVFiJrLAiGFOoUEP9jFBlrLf68Ebu/exec',
@@ -2302,7 +2308,10 @@
     // LOAD DATA ON PAGE READY
     // ===========================
     document.addEventListener('DOMContentLoaded', () => {
-        loadGifts();
+        if (CONFIG.showGiftRegistry) {
+            document.getElementById('gift-registry').style.display = '';
+            loadGifts();
+        }
         loadWishes();
         loadPlaylist();
     });
