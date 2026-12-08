@@ -553,6 +553,11 @@
             display: block; font-size: 0.78rem; letter-spacing: 0.15em;
             color: rgba(240,232,219,0.55); margin-top: 0.35rem;
         }
+        .video-tagline {
+            font-family: var(--font-display); font-style: italic; font-weight: 300;
+            font-size: clamp(1.4rem, 4vw, 1.9rem); color: var(--gold-light);
+            letter-spacing: 0.06em; margin-top: 3rem;
+        }
         .video-note {
             font-size: 0.7rem; letter-spacing: 0.15em; color: rgba(240,232,219,0.45);
             margin-top: 3.5rem;
@@ -1149,11 +1154,11 @@
     <!-- ============ COVER ============ -->
     <!-- GANTI FOTO COVER: ubah path di --cover-img (pakai tanda kutip karena nama file ada spasinya).
          --cover-pos = bagian foto yang difokuskan, misal: center 30% (lebih ke atas), center bottom, dll. -->
-    <div id="cover" style="--cover-img: url('assets/images/halaman-awal.jpg'); --cover-pos: center 35%;">
+    <div id="cover" style="--cover-img: url('assets/images/ayah.jpeg'); --cover-pos: center 35%;">
         <div class="cover-bg"></div>
         <div class="cover-inner">
             <i data-lucide="mail" class="envelope-icon"></i>
-            <p class="the-wedding">The Wedding Of</p>
+            <p class="the-wedding">Undangan Pernikahan anak kami:</p>
             <p class="couple-name">Ali</p>
             <span class="ampersand">&amp;</span>
             <p class="couple-name">Alo</p>
@@ -1177,7 +1182,6 @@
             <li><a href="#mempelai"><i data-lucide="heart" style="width:16px;height:16px;"></i>Mempelai</a></li>
             <li><a href="#venue"><i data-lucide="map-pin" style="width:16px;height:16px;"></i>Venue</a></li>
             <li><a href="#rsvp"><i data-lucide="check-circle" style="width:16px;height:16px;"></i>RSVP</a></li>
-            <li><a href="#gift"><i data-lucide="gift" style="width:16px;height:16px;"></i>Gift</a></li>
             <li><a href="#wishes"><i data-lucide="message-circle" style="width:16px;height:16px;"></i>Wishes</a></li>
         </ul>
     </nav>
@@ -1269,66 +1273,6 @@
         </div>
     </section>
 
-    <!-- ============ 4. OUR JOURNEY ============ -->
-    <section class="journey-section" id="journey">
-        <div class="section-inner">
-            <p class="section-label" data-aos="fade-up">Our Love Story</p>
-            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">The Journey of ❤️</h2>
-            <div class="divider" data-aos="fade-up" data-aos-delay="150"></div>
-            <div class="timeline">
-                <!-- GANTI: isi cerita journey kalian -->
-                <div class="timeline-item" data-aos="fade-up">
-                    <div class="timeline-content">
-                        <p class="timeline-date">Agustus 2023</p>
-                        <p class="timeline-title">Sua Pertama</p>
-                        <p class="timeline-desc">Pertemuan singkat nan sederhana di PT. Industri Kereta Api (Persero) - Kota Madiun. Dengan begitu banyak dan nyaringnya suara kereta api, debar kami kala itu jauh lebih nyaring lagi.</p>
-                    </div>
-                    <div class="timeline-dot"></div>
-                </div>
-                <div class="timeline-item" data-aos="fade-up">
-                    <div class="timeline-content">
-                        <p class="timeline-date">Oktober 2023</p>
-                        <p class="timeline-title">Satu Membahu</p>
-                        <p class="timeline-desc">Berawal dari obrolan sederhana dan percakapan tentang nanti mau jadi apa, kami mulai saling bertukar pikiran-pikiran di kepala. Dan kemudian waktu menyimpul senyuman, aku dan dia bersepakat menguratkan genggaman.</p>
-                    </div>
-                    <div class="timeline-dot"></div>
-                </div>
-                <div class="timeline-item" data-aos="fade-up">
-                    <div class="timeline-content">
-                        <p class="timeline-date">Desember 2023 - Desember 2025</p>
-                        <p class="timeline-title">Juang Astrajingga</p>
-                        <p class="timeline-desc">Setelah kami bersepakat saling menyatukan bahu, semua tantangan yang datang malah membuat kami semakin tahu. Kami saling ada untuk melengkapkan, kami percaya halang rintang adalah bagian manis yang malah menguatkan.</p>
-                    </div>
-                    <div class="timeline-dot"></div>
-                </div>
-                <div class="timeline-item" data-aos="fade-up">
-                    <div class="timeline-content">
-                        <p class="timeline-date">Januari 2026 - Agustus 2026</p>
-                        <p class="timeline-title">Adagium Petala Faruqa</p>
-                        <p class="timeline-desc">Kita memapah renjana menuju bumantara, meneguhkan pundak lewat doa pada Sang Maha. Mengurutkan rencana-rencana kecil yang hendak dicapai, menyicil setiap rongga rindu yang sudah mulai ramai.</p>
-                    </div>
-                    <div class="timeline-dot"></div>
-                </div>
-                <div class="timeline-item" data-aos="fade-up">
-                    <div class="timeline-content">
-                        <p class="timeline-date">6 September 2026 - 25 Desember 2026</p>
-                        <p class="timeline-title">Anantya Asmara Kinanloka</p>
-                        <p class="timeline-desc">Rencana-rencana hebat yang telah kita susun, rencana yang kita sembunyikan dari kerumun. Akhirnya menemui klimaks yang kita idamkan, semua bunga betaburan untuk menyelamati hati yang akan disatukan. Lewat lamaran di 6 September 2026 kemarin, dan pernikahan yang akan kita tunaikan di 25 Desember 2026 nantinya. Kita sama-sama tidak sabar, bagaimana hari esok akan megah menggelegar.</p>
-                    </div>
-                    <div class="timeline-dot"></div>
-                </div>
-                <div class="timeline-item" data-aos="fade-up">
-                    <div class="timeline-content">
-                        <p class="timeline-date">26 Desember 2026 - Selamanya</p>
-                        <p class="timeline-title">Suaka Margarasa</p>
-                        <p class="timeline-desc">Seperti kata Sapardi yang hendak mencintai dengan sederhana, aku akan membuatmu bahagia tanpa merasa dahaga. Kita wujudkan berdua setiap ingin di masa mendatang, kita pelihara 'saling' penuh tenang bila nanti meremang. Kau sudah merupa oksigen yang aku hirup, sebab denganmu aku mampu kembali merasa hidup. Terimakasih atas segala indah yang kau buat, dalam bilik jantung paling rapat, 'kita' akan aku rawat.</p>
-                    </div>
-                    <div class="timeline-dot"></div>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- ============ 5. GALLERY ============ -->
     <section class="gallery-section" id="gallery">
         <div class="section-inner">
@@ -1384,24 +1328,8 @@
                         <span class="vc-meta">Kediri &middot; 6 September 2026</span>
                     </figcaption>
                 </figure>
-                <figure class="video-item" data-aos="fade-up" data-aos-delay="200">
-                    <div class="video-frame">
-                        <span class="vf-corner tl"></span><span class="vf-corner tr"></span><span class="vf-corner bl"></span><span class="vf-corner br"></span>
-                        <div class="video-wrapper landscape">
-                            <iframe src="https://www.youtube.com/embed/ENNRYtpBbM8?rel=0&enablejsapi=1"
-                                title="Sneakpeek Engagement Alodia &amp; Irfan"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                                referrerpolicy="strict-origin-when-cross-origin"
-                                allowfullscreen loading="lazy">
-                            </iframe>
-                        </div>
-                    </div>
-                    <figcaption class="video-caption">
-                        <span class="vc-kicker">Sneakpeek</span>
-                        <span class="vc-title">#ALOveshouldbeFAN</span>
-                    </figcaption>
-                </figure>
             </div>
+            <p class="video-tagline" data-aos="fade-up">#ALOveshouldbeFAN</p>
             <!-- <p class="video-note">Musik latar berhenti otomatis saat video diputar</p> -->
         </div>
     </section>
@@ -1521,60 +1449,6 @@
                 <li><b>02</b><span>Tulis namamu, lalu izinkan akses kamera.</span></li>
                 <li><b>03</b><span>Jepret foto dan video. Semuanya masuk ke album bersama.</span></li>
             </ul>
-        </div>
-    </section>
-
-    <!-- ============ 9. GIFT & REKENING ============ -->
-    <section class="gift-section" id="gift">
-        <div class="section-inner">
-            <p class="section-label" data-aos="fade-up">Wedding Gift</p>
-            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Hadiah & Amplop Digital</h2>
-            <div class="divider" data-aos="fade-up" data-aos-delay="150"></div>
-
-            <!-- Rekening -->
-            <div class="rekening-grid" data-aos="fade-up" data-aos-delay="200">
-                <!-- GANTI: nomor rekening -->
-                <div class="rekening-card">
-                    <p class="bank-name">Bank Seabank (SB)</p>
-                    <p class="account-number">901639220734</p>
-                    <p class="account-name">a.n. Muh. Irfan Ali</p>
-                    <button class="btn-copy" onclick="copyText('901639220734')">Salin No. Rek</button>
-                </div>
-                <div class="rekening-card">
-                    <p class="bank-name">Bank Seabank (SB)</p>
-                    <p class="account-number">901809579499</p>
-                    <p class="account-name">a.n. Alodia Kinanti Faruqa</p>
-                    <button class="btn-copy" onclick="copyText('901809579499')">Salin No. Rek</button>
-                </div>
-            </div>
-
-            <!-- Gift Registry (tampil hanya jika CONFIG.showGiftRegistry = true) -->
-            <div id="gift-registry" style="display:none">
-            <p class="gift-subtitle" data-aos="fade-up">Gift Registry - A little something to make our new chapter even more special.</p>
-            <p class="gift-desc" data-aos="fade-up">Bagi Bapak/Ibu/Saudara/i yang berkenan memberikan hadiah dalam bentuk barang, kami telah menyediakan daftar pilihan agar setiap hadiah dapat menjadi sesuatu yang istimewa dan tidak berulang.</p>
-
-            <p class="gift-note" data-aos="fade-up">
-                Kehadiran dan doa restu Bapak/Ibu/Saudara/i adalah hadiah terindah bagi kami.
-                Namun apabila berkenan memberikan tanda kasih, dengan segala hormat dapat dibawa
-                langsung pada hari bahagia kami, atau dikirimkan ke alamat di bawah ini.
-                Apa pun bentuknya, akan kami terima dengan penuh syukur dan kami simpan sebagai
-                kenangan manis di awal perjalanan kami berdua.
-            </p>
-
-            <!-- GANTI: alamat pengiriman -->
-            <div class="shipping-address" data-aos="fade-up">
-                <p class="shipping-label">Alamat Pengiriman Hadiah</p>
-                <p>Alodia Kinanti Faruqa</p>
-                <p>Jl. Ken Arok Gg. Setono No. 293</p>
-                <p>Ds. Kwadungan, Kec. Ngasem</p>
-                <p>Kab. Kediri, Jawa Timur 64182</p>
-                <p>HP: 085854700578</p>
-            </div>
-
-            <div class="gift-grid" id="gift-grid" data-aos="fade-up">
-                <p style="grid-column:1/-1;text-align:center;color:var(--charcoal-light);font-size:0.85rem;">Memuat daftar hadiah...</p>
-            </div>
-            </div>
         </div>
     </section>
 
@@ -2308,7 +2182,7 @@
     // LOAD DATA ON PAGE READY
     // ===========================
     document.addEventListener('DOMContentLoaded', () => {
-        if (CONFIG.showGiftRegistry) {
+        if (CONFIG.showGiftRegistry && document.getElementById('gift-registry')) {
             document.getElementById('gift-registry').style.display = '';
             loadGifts();
         }
