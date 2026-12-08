@@ -87,16 +87,6 @@
             animation: coverZoom 18s ease-out forwards;
         }
         @keyframes coverZoom { to { transform: scale(1); } }
-        /* Layar lebar (laptop): foto utuh di tengah, sisi kiri-kanan diisi foto yang sama versi blur */
-        .cover-photo {
-            position: absolute; inset: 0; display: none;
-            background-image: var(--cover-img);
-            background-size: contain; background-repeat: no-repeat; background-position: center;
-        }
-        @media (min-aspect-ratio: 4/5) {
-            .cover-photo { display: block; }
-            .cover-bg { filter: blur(22px) brightness(0.75); transform: scale(1.15); animation: none; }
-        }
         /* Lapisan gelap supaya tulisan tetap terbaca di atas foto */
         #cover::before {
             content: ''; position: absolute; inset: 0; z-index: 1;
@@ -634,6 +624,32 @@
         }
         .rsvp-section .section-label { color: var(--cream-dark); }
         .rsvp-section .section-title { color: var(--cream); }
+        /* Foto keluarga + kalimat undangan di atas form RSVP */
+        .family-invite { max-width: 520px; margin: 0 auto 4rem; }
+        .family-photo {
+            position: relative; width: min(300px, 78vw); margin: 0 auto 2.2rem; padding: 10px;
+            border: 1px solid rgba(240,232,219,0.45);
+        }
+        .family-photo::before {
+            content: ''; position: absolute; inset: -8px;
+            border: 1px solid rgba(240,232,219,0.2); pointer-events: none;
+        }
+        .family-photo img {
+            display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover;
+            box-shadow: 0 20px 45px rgba(0,0,0,0.25);
+        }
+        .family-kicker {
+            font-size: 0.66rem; letter-spacing: 0.4em; text-transform: uppercase;
+            color: var(--cream-dark); opacity: 0.85;
+        }
+        .family-text {
+            font-family: var(--font-display); font-style: italic; font-weight: 300;
+            font-size: 1.2rem; line-height: 1.85; color: var(--cream); margin-top: 1rem;
+        }
+        .family-sign {
+            font-family: var(--font-display); font-size: 1.5rem; font-style: italic;
+            color: var(--gold-light); margin-top: 1.4rem;
+        }
         .rsvp-form {
             max-width: 480px; margin: 2rem auto 0; text-align: left;
         }
@@ -1164,9 +1180,8 @@
     <!-- ============ COVER ============ -->
     <!-- GANTI FOTO COVER: ubah path di --cover-img (pakai tanda kutip karena nama file ada spasinya).
          --cover-pos = bagian foto yang difokuskan, misal: center 30% (lebih ke atas), center bottom, dll. -->
-    <div id="cover" style="--cover-img: url('assets/images/ayah.jpeg'); --cover-pos: center 20%;">
+    <div id="cover" style="--cover-img: url('assets/images/halaman-awal.jpg'); --cover-pos: center 35%;">
         <div class="cover-bg"></div>
-        <div class="cover-photo"></div>
         <div class="cover-inner">
             <i data-lucide="mail" class="envelope-icon"></i>
             <p class="the-wedding">Undangan Pernikahan anak kami:</p>
@@ -1405,6 +1420,21 @@
     <!-- ============ 8. RSVP ============ -->
     <section class="rsvp-section" id="rsvp">
         <div class="section-inner">
+            <!-- Foto keluarga & kalimat undangan (GANTI teks / nama keluarga bila perlu) -->
+            <div class="family-invite" data-aos="fade-up">
+                <div class="family-photo"><img src="assets/images/ayah.jpeg" alt="Keluarga yang berbahagia" loading="lazy"></div>
+                <p class="family-kicker">Kami yang Berbahagia</p>
+                <p class="family-text">
+                    Dengan penuh rasa syukur, kami yang berbahagia mengundang Bapak/Ibu/Saudara/i
+                    untuk hadir dan memberikan doa restu pada hari pernikahan putri kami.
+                    Kehadiran Bapak/Ibu/Saudara/i merupakan kehormatan dan kebahagiaan bagi kami sekeluarga.
+                </p>
+                <p class="family-text">
+                    Untuk membantu kami mempersiapkan penyambutan dengan sebaik-baiknya,
+                    mohon berkenan mengonfirmasi kehadiran melalui formulir di bawah ini.
+                </p>
+                <p class="family-sign">Bapak Imam Rohani Sekeluarga</p>
+            </div>
             <p class="section-label" data-aos="fade-up">Konfirmasi Kehadiran Untuk Acara Resepsi</p>
             <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">RSVP</h2>
             <div class="divider" style="background:rgba(255,255,255,0.3);" data-aos="fade-up" data-aos-delay="150"></div>
