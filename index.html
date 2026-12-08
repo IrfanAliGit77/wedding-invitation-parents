@@ -87,6 +87,16 @@
             animation: coverZoom 18s ease-out forwards;
         }
         @keyframes coverZoom { to { transform: scale(1); } }
+        /* Layar lebar (laptop): foto utuh di tengah, sisi kiri-kanan diisi foto yang sama versi blur */
+        .cover-photo {
+            position: absolute; inset: 0; display: none;
+            background-image: var(--cover-img);
+            background-size: contain; background-repeat: no-repeat; background-position: center;
+        }
+        @media (min-aspect-ratio: 4/5) {
+            .cover-photo { display: block; }
+            .cover-bg { filter: blur(22px) brightness(0.75); transform: scale(1.15); animation: none; }
+        }
         /* Lapisan gelap supaya tulisan tetap terbaca di atas foto */
         #cover::before {
             content: ''; position: absolute; inset: 0; z-index: 1;
@@ -1154,8 +1164,9 @@
     <!-- ============ COVER ============ -->
     <!-- GANTI FOTO COVER: ubah path di --cover-img (pakai tanda kutip karena nama file ada spasinya).
          --cover-pos = bagian foto yang difokuskan, misal: center 30% (lebih ke atas), center bottom, dll. -->
-    <div id="cover" style="--cover-img: url('assets/images/ayah.jpeg'); --cover-pos: center 35%;">
+    <div id="cover" style="--cover-img: url('assets/images/ayah.jpeg'); --cover-pos: center 20%;">
         <div class="cover-bg"></div>
+        <div class="cover-photo"></div>
         <div class="cover-inner">
             <i data-lucide="mail" class="envelope-icon"></i>
             <p class="the-wedding">Undangan Pernikahan anak kami:</p>
