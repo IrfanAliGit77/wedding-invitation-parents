@@ -1481,27 +1481,6 @@
         </div>
     </section>
 
-    <!-- ============ 11. PLAYLIST REQUEST ============ -->
-    <section class="playlist-section" id="playlist">
-        <div class="section-inner">
-            <p class="section-label" data-aos="fade-up">Song Request</p>
-            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Playlist Request</h2>
-            <div class="divider" style="background:rgba(255,255,255,0.3);" data-aos="fade-up" data-aos-delay="150"></div>
-            <p style="text-align:center;font-size:0.88rem;opacity:0.7;margin-bottom:1rem;" data-aos="fade-up">
-                Request lagu favoritmu untuk diputar di resepsi kami!
-            </p>
-            <div class="playlist-form" data-aos="fade-up" data-aos-delay="200">
-                <input class="playlist-input" type="text" id="pl-name" placeholder="Nama kamu">
-                <input class="playlist-input" type="text" id="pl-song" placeholder="Judul lagu — Artis (misal: Perfect — Ed Sheeran)">
-                <button class="btn-playlist" id="pl-btn" onclick="submitPlaylist()">Request Lagu</button>
-                <p class="form-msg" id="pl-msg"></p>
-            </div>
-            <div class="playlist-list" id="playlist-list">
-                <!-- loaded dynamically -->
-            </div>
-        </div>
-    </section>
-
     <!-- ============ FOOTER ============ -->
     <footer>
         <p class="footer-names">Ali ❤️ Alo</p>
@@ -1603,7 +1582,6 @@
         document.getElementById('guest-display').textContent = decoded;
         document.getElementById('rsvp-name').value = decoded;
         document.getElementById('wish-name').value = decoded;
-        document.getElementById('pl-name').value = decoded;
     }
     
     // ===========================
@@ -2198,7 +2176,6 @@
             loadGifts();
         }
         loadWishes();
-        loadPlaylist();
     });
     </script>
 </body>
